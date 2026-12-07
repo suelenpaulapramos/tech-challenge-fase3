@@ -1,0 +1,20 @@
+# Credenciais: nunca subir (padrões específicos, para não bloquear arquivos legítimos)
+*service-account*.json
+*service_account*.json
+*credentials*.json
+*credencial*.json
+gcp-*.json
+*.pem
+*.key
+.env
+
+# Python e notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Dados: só amostras pequenas sobem
+data/*.parquet
+data/*.csv
+!data/amostra_*.csv

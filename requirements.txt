@@ -1,0 +1,9 @@
+# Versões testadas (Python 3.11+). Instalar com: pip install -r requirements.txt
+numpy>=1.26
+pandas>=2.2
+scipy>=1.11
+scikit-learn>=1.4
+shap>=0.45
+matplotlib>=3.8
+seaborn>=0.13
+pytest>=8.0
